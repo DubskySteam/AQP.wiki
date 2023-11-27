@@ -21,6 +21,15 @@ Every module has a utility GET request that returns "Pong!" to check for availab
 
 * getSettings/{ID}
 * setSettings/{ID}
-
 * getVisiblity/{ID}
 * setVisiblity/{ID}
+
+# Quest endpoints
+
+# Achievement endpoints
+
+# Leaderboard endpoints
+
+* getList/{length}
+> Sorted by KM as of default
+* getSortedByQuests
