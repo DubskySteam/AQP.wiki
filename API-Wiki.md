@@ -45,4 +45,4 @@ Every module has a utility GET request that returns "Pong!" to check for availab
 
 * getList/{length}
 > Sorted by KM as of default
-* getSortedByQuests
+* getListByQuests/{length}
