@@ -5,13 +5,22 @@ Every module has a utility GET request that returns "Pong!" to check for availab
 
 # Group Endpoints
 
-### getGroupByName/{name}
+* getGroupByName/{name}
 
-### getGroupByID/{ID}
+* getGroupByID/{ID}
 
-### getAllGroups
+* getAllGroups
 
-### createGroup
-Takes a Group JSON as Input
+* createGroup
 
-### deleteGroup/{ID}
+> Takes a Group JSON as Input
+
+* deleteGroup/{ID}
+
+# Profile settings Endpoints
+
+* getSettings/{ID}
+* setSettings/{ID}
+
+* getVisiblity/{ID}
+* setVisiblity/{ID}
