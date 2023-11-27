@@ -5,8 +5,13 @@ Every module has a utility GET request that returns "Pong!" to check for availab
 
 # Group Endpoints
 
-getGroupByName/{name}
-getGroupByID/{ID}
-getAllGroups
-createGroup //Takes a Group JSON as Input
-deleteGroup/{ID}
+### getGroupByName/{name}
+
+### getGroupByID/{ID}
+
+### getAllGroups
+
+### createGroup
+Takes a Group JSON as Input
+
+### deleteGroup/{ID}
