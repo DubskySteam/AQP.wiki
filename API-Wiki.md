@@ -1,1 +1,12 @@
-Welcome to the AQP wiki!
+# General information
+
+The API endpoints run under ../SmartSocial/api/{module}/{specific endpoint}
+Every module has a utility GET request that returns "Pong!" to check for availability. Just remove the endpoint part of the url.
+
+# Group Endpoints
+
+getGroupByName/{name}
+getGroupByID/{ID}
+getAllGroups
+createGroup //Takes a Group JSON as Input
+deleteGroup/{ID}
