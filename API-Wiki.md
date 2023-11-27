@@ -29,8 +29,9 @@ Every module has a utility GET request that returns "Pong!" to check for availab
 # Quest endpoints
 > ../quests/..
 
-* getQuests
+* getAll
 > Returns all Quests
+* getByID/{id}
 * getUserQuests/{id}
 > Return alls quests a user currently has
 * giveQuest
