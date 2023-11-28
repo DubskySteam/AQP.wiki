@@ -41,6 +41,10 @@ Every module has a utility GET request that returns "Pong!" to check for availab
 # Achievement endpoints
 > ../achievements/..
 
+* getAllAchievements
+* getById/{id}
+* getByName/{name}
+
 # Leaderboard endpoints
 > ../leaderboard/..
 
